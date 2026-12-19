@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+:root {
+  --brand-primary: #9e5a68;
+  --brand-primary-hover: #854654;
+  --brand-primary-soft: rgba(158, 90, 104, 0.12);
+  --brand-blush: #f7dadf;
+  --brand-blush-strong: #f2c8d0;
+  --brand-blush-soft: #fcf1f3;
+  --brand-secondary: #4f6d5e;
+  --brand-background: #fdf9fa;
+  --brand-surface: #ffffff;
+  --brand-surface-alt: #f8ecef;
+  --brand-text: #2c2124;
+  --brand-muted: #705a60;
+  --brand-border: #ebd7dc;
+  --brand-dark: #2c2124;
+  --brand-dark-elevated: #ffffff;
+}
+
+@layer base {
+  html {
+    font-family: "Vazirmatn", "IRANSansX", "Segoe UI", Tahoma, sans-serif;
+    background-color: var(--brand-background);
+    color: var(--brand-text);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--brand-background);
+    color: var(--brand-text);
+    overflow-x: clip;
+    margin: 0;
+  }
+
+  button,
+  a,
+  [role="button"] {
+    touch-action: manipulation;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--brand-primary);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide scrollbars cleanly inside horizontal product/story carousels */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Subtle dot pattern derived from the blush brand palette flanking the hero banner */
+.hero-geo-pattern {
+  background-image: radial-gradient(circle at 1px 1px, rgba(158, 90, 104, 0.12) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+/* Marquee keyframes for dual-row style & collection showcase */
+@keyframes marquee-ltr {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marquee-rtl {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-marquee-forward {
+  animation: marquee-ltr 36s linear infinite;
+}
+
+.animate-marquee-reverse {
+  animation: marquee-rtl 40s linear infinite;
+}
+
+.marquee-paused .animate-marquee-forward,
+.marquee-paused .animate-marquee-reverse {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-marquee-forward,
+  .animate-marquee-reverse {
+    animation: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

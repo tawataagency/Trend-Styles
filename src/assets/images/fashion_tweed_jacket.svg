@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F7F3F4"/>
+  <ellipse cx="200" cy="342" rx="112" ry="12" fill="#E8DCDF" opacity="0.72"/>
+  <defs>
+    <pattern id="tweedWeave" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#EFE8E6"/>
+      <path d="M0 4 H14 M0 11 H14" stroke="#D7C8C4" stroke-width="1"/>
+      <path d="M4 0 V14 M11 0 V14" stroke="#CBB7B2" stroke-width="0.9"/>
+      <rect x="6" y="6" width="2" height="2" fill="#9E5A68" opacity="0.35"/>
+    </pattern>
+  </defs>
+  <g stroke="#403538" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Left sleeve -->
+    <path d="M126 98 L76 146 L62 288 L100 292 L120 190 L132 152 Z" fill="url(#tweedWeave)"/>
+    <!-- Right sleeve -->
+    <path d="M274 98 L324 146 L338 288 L300 292 L280 190 L268 152 Z" fill="url(#tweedWeave)"/>
+    <!-- Cropped jacket body -->
+    <path d="M126 98 L164 80 Q200 94 236 80 L274 98 L280 302 L120 302 Z" fill="url(#tweedWeave)"/>
+    <!-- Contrasting braided trim along neckline, front opening, hem, cuffs -->
+    <path d="M164 80 Q200 98 236 80" stroke="#9E5A68" stroke-width="6" fill="none"/>
+    <path d="M200 92 L200 302" stroke="#9E5A68" stroke-width="5.5"/>
+    <path d="M120 298 L280 298" stroke="#9E5A68" stroke-width="5"/>
+    <path d="M62 286 L100 290" stroke="#9E5A68" stroke-width="4.5"/>
+    <path d="M338 286 L300 290" stroke="#9E5A68" stroke-width="4.5"/>
+    <!-- Decorative pearl-gold buttons -->
+    <circle cx="200" cy="128" r="6" fill="#F8E7D2" stroke="#8C6D46" stroke-width="1.6"/>
+    <circle cx="200" cy="172" r="6" fill="#F8E7D2" stroke="#8C6D46" stroke-width="1.6"/>
+    <circle cx="200" cy="216" r="6" fill="#F8E7D2" stroke="#8C6D46" stroke-width="1.6"/>
+    <circle cx="200" cy="260" r="6" fill="#F8E7D2" stroke="#8C6D46" stroke-width="1.6"/>
+    <!-- Pocket flaps with braid -->
+    <rect x="136" y="156" width="42" height="32" rx="3" fill="url(#tweedWeave)"/>
+    <path d="M136 156 H178" stroke="#9E5A68" stroke-width="4"/>
+    <circle cx="157" cy="166" r="4" fill="#F8E7D2" stroke="#8C6D46" stroke-width="1.4"/>
+    <rect x="222" y="156" width="42" height="32" rx="3" fill="url(#tweedWeave)"/>
+    <path d="M222 156 H264" stroke="#9E5A68" stroke-width="4"/>
+    <circle cx="243" cy="166" r="4" fill="#F8E7D2" stroke="#8C6D46" stroke-width="1.4"/>
+  </g>
+</svg>
